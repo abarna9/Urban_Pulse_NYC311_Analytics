@@ -38,6 +38,9 @@ and Resolution Analytics.
 
 ## How to Run
 
+Dataset Setup:
+Extract urban_pulse_final_dataset.zip and place urban_pulse_final_dataset.csv in the same folder as app.py
+
 Install dependencies:
     
     python -m pip install -r requirements.txt 
