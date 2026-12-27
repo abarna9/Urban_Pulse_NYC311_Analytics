@@ -1,0 +1,34 @@
+Column_Name,Data_Type,Missing_Count,Missing_Percentage,Meaning,Transformation,Analytical_Use
+unique_key,string,0,0.0,Unique identifier for each complaint,Preserved as string,Request volume and uniqueness
+created_date,datetime64[ns],0,0.0,Complaint creation timestamp,Converted to datetime,Time-based analysis
+agency,object,0,0.0,Responsible agency code,Retained;text whitespace cleaned where applicable,Agency workload analysis
+agency_name,object,0,0.0,Full agency name,Retained;text whitespace cleaned where applicable,Agency identification
+complaint_type,object,0,0.0,Complaint category,Retained;text whitespace cleaned where applicable,Complaint category analysis
+descriptor,object,1771,1.77,Detailed complaint description,Retained;text whitespace cleaned where applicable,Complaint detail analysis
+location_type,object,6955,6.96,Type of Complaint location,Retained;text whitespace cleaned where applicable,Location classification
+incident_zip,string,867,0.87,Incident zip code,Preserved as string,ZIP code analysis
+incident_address,object,2802,2.8,Incident street address,Retained;text whitespace cleaned where applicable,Incident location reference
+street_name,object,2806,2.81,Incident Street name,Retained;text whitespace cleaned where applicable,Street-level analysis
+borough,object,0,0.0,NYC Borough,Retained;text whitespace cleaned where applicable,Borough comparison
+status,object,0,0.0,Current complaint status,Retained;text whitespace cleaned where applicable,Status distribution
+community_board,object,0,0.0,NYC community board,Retained;text whitespace cleaned where applicable,Community-level analysis
+open_data_channel_type,object,0,0.0,Complaint reporting channel,Retained;text whitespace cleaned where applicable,Reporting channel analysis
+latitude,float64,1362,1.36,Geographic latitude,Validation using coordinate bounds,Geographic mapping
+longitude,float64,1362,1.36,Geographic longitude,Validation using coordinate bounds,Geographic mapping
+park_facility_name,object,31,0.03,Park or facility name,Retained;text whitespace cleaned where applicable,Park-related analysis
+park_borough,object,0,0.0,Borough associated with park,Retained;text whitespace cleaned where applicable,Park location analysis
+vehicle_type,object,95277,95.28,Vehicle category,Retained;text whitespace cleaned where applicable,Vehicle-related complaints
+resolution_description,object,14967,14.97,Recorded resolution details,Retained;text whitespace cleaned where applicable,Resolution review
+resolution_action_updated_date,datetime64[ns],14295,14.3,Resolution update timestamp,Converted to datetime,Resolution update review
+closed_date,datetime64[ns],30794,30.79,Recorded closure timestamp,Converted to datetime,Closure analysis
+bridge_highway_name,object,99388,99.39,Bridge or highway name,Retained;text whitespace cleaned where applicable,Transportation location analysis
+due_date,datetime64[ns],99656,99.66,Expected Completion deadline,Converted to datetime,Deadline validation
+taxi_company_borough,object,99920,99.92,Taxi company borough,Retained;text whitespace cleaned where applicable,Taxi-related analysis
+valid_coordinates,bool,0,0.0,Usable coordinate indicator,Derived during feature engineering,Geographic data filtering
+invalid_resolution,bool,0,0.0,Invalid closure duration indicator,Derived during feature engineering,Resolution data validation
+resolution_hours,float64,30838,30.84,Valid resolution duration in hours,Derived during feature engineering,Resolution statistics and KPIs
+is_closed,bool,0,0.0,Record closure indicator,Derived during feature engineering,Closure rate and open requests
+created_year,int64,0,0.0,Complaint creation year,Derived during feature engineering,Year-based grouping
+created_month,int64,0,0.0,Complaint creation month,Derived during feature engineering,Monthly trends
+created_weekday,object,0,0.0,Complaint creation weekday,Derived during feature engineering,Weekday demand analysis
+created_hour,int64,0,0.0,Complaint creation hour,Derived during feature engineering,Hourly demand analysis
